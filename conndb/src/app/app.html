@@ -1,0 +1,18 @@
+<h2>Lista della Spesa</h2>
+
+<input [(ngModel)]="nuovoElemento" placeholder="Aggiungi...">
+<button (click)="aggiungi()">Aggiungi</button>
+
+<button (click)="svuotaTutto()" style="background-color: red; color: white; margin-left: 10px;">
+  Svuota Tutto
+</button>
+
+<ul>
+  <li *ngFor="let item of lista()">
+    {{ item.id }} - {{ item.elemento }}
+    
+    <button (click)="elimina(item.id)" style="margin-left: 10px;">
+      X
+    </button>
+  </li>
+</ul>
